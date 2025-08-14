@@ -1,0 +1,9 @@
+yfinance
+pandas
+matplotlib
+ipykernel
+lxml
+numpy
+faiss-cpu
+scikit-learn
+seaborn
